@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
-  "url": "https://raw.githubusercontent.com/marioavittore-hash/sonora-apk/main/Sonora%202.6.apk",
-  "sha256": "b8a36865d1303eab85cac90669b1da20d24be92123702444f9cf1603158ba69b",
-  "notas": "Botão que troca o vídeo entre o celular e a multimídia do carro."
+  "versionCode": 21,
+  "versionName": "3.0",
+  "url": "https://raw.githubusercontent.com/marioavittore-hash/sonora-apk/main/Sonora%203.0.apk",
+  "sha256": "a87220cf5f2b03cbb701b9f2534b9beb61c7ffb408462a578b0473383e049c31",
+  "notas": "Quando o vídeo vai para o celular, a multimídia do carro volta à tela normal do Sonora. Botão Atualizar corrigido. Restaurar uma cópia dos seus dados. Mais segurança ao editar vídeos e ao passar para outra tela."
 }
