@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "3.0",
-  "url": "https://raw.githubusercontent.com/marioavittore-hash/sonora-apk/main/Sonora%203.0.apk",
-  "sha256": "a87220cf5f2b03cbb701b9f2534b9beb61c7ffb408462a578b0473383e049c31",
-  "notas": "Quando o vídeo vai para o celular, a multimídia do carro volta à tela normal do Sonora. Botão Atualizar corrigido. Restaurar uma cópia dos seus dados. Mais segurança ao editar vídeos e ao passar para outra tela."
+  "versionCode": 22,
+  "versionName": "3.1",
+  "url": "https://raw.githubusercontent.com/marioavittore-hash/sonora-apk/main/Sonora%203.1.apk",
+  "sha256": "54a5c8aa5e128d8a47604e6926cf6f6e667d9023c8456e288d72f00b1803dd24",
+  "notas": "A partir desta versão, o próprio Sonora se atualiza: toque em Atualizar e confirme na janela do Android. O KingInstaller fica só como reserva."
 }
