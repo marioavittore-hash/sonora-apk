@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "3.2",
-  "url": "https://raw.githubusercontent.com/marioavittore-hash/sonora-apk/main/Sonora%203.2.apk",
-  "sha256": "445319d9b2f9c5e3f8fd875c021cf533660860c1037f3aae74b15d8f73c2202b",
-  "notas": "Com o vídeo no celular, a multimídia do carro mostra a música, o tempo, os comandos, as listas e a busca. A troca funciona pelo celular e pelo carro."
+  "versionCode": 24,
+  "versionName": "3.3",
+  "url": "https://raw.githubusercontent.com/marioavittore-hash/sonora-apk/main/Sonora%203.3.apk",
+  "sha256": "62e32e6273308401c87ae0e6f7d0e6a595f0a2e540064bbbd8386f7785095c26",
+  "notas": "Tela inicial nova na multimídia: capa, botão roxo de tocar e as abas Favoritos, Vídeos, Gêneros, Artistas, Histórico e Playlists. Botão flutuante dentro das listas do carro. O botão \"Só som\" tira o vídeo da multimídia."
 }
