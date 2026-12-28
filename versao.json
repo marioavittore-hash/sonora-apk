@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "3.4",
-  "url": "https://raw.githubusercontent.com/marioavittore-hash/sonora-apk/main/Sonora%203.4.apk",
-  "sha256": "c44cf6735cff24aab4fba4836df46a918fb401eb7366fb9e0e25d02289b97929",
-  "notas": "Vídeo na multimídia: com o carro estacionado, o botão \"Ver vídeo\" libera a imagem mesmo quando falta a velocidade do GPS. Quando não houver vídeo, a tela mostra o motivo em destaque."
+  "versionCode": 26,
+  "versionName": "3.5",
+  "url": "https://raw.githubusercontent.com/marioavittore-hash/sonora-apk/main/Sonora%203.5.apk",
+  "sha256": "1776e5464a0494fd07ab77f7f4897ff57c6a4db78b8624d57ea920753a45e5cd",
+  "notas": "A busca de letras ficou mais completa: tenta de várias formas, mostra opções quando a música aparece com outro cantor e avisa quando o site de letras não responde."
 }
