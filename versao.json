@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "3.9",
-  "url": "https://raw.githubusercontent.com/marioavittore-hash/sonora-apk/main/Sonora%203.9.apk",
-  "sha256": "837f234bbde21203292d46e00d8b31c4aa6ba34174b09aec20eb9a3c5299be74",
-  "notas": "Dois toques no lado direito do vídeo avançam 10 segundos; no esquerdo, voltam 10. Continue tocando para somar mais 10. Configurações mostra a versão certa e \"Desenvolvido por Mário Vittore\"."
+  "versionCode": 31,
+  "versionName": "3.10",
+  "url": "https://raw.githubusercontent.com/marioavittore-hash/sonora-apk/main/Sonora%203.10.apk",
+  "sha256": "3c816dda73c5fdf4b3903c0ece53577c4172f7860f60956140c42b56cf9f6180",
+  "notas": "Letra: agora ela fica guardada no aplicativo e, nos vídeos MP4, também dentro do vídeo. No Letras.mus.br, abra a música e toque em \"Guardar esta letra\". O widget voltou a mostrar a letra dessas músicas."
 }
