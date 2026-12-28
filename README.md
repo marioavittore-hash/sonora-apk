@@ -2,7 +2,7 @@
 
 Arquivos de instalação do app Sonora para Android 10 ou mais novo.
 
-**[Baixar a versão mais nova](https://raw.githubusercontent.com/marioavittore-hash/sonora-apk/main/Sonora%203.4.apk)**
+**[Baixar a versão mais nova](https://raw.githubusercontent.com/marioavittore-hash/sonora-apk/main/Sonora%203.5.apk)**
 
 Instale pelo **KingInstaller** ("Instalar como king") para o "Sonora Vídeo" aparecer na multimídia do carro.
 
