@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "3.6",
-  "url": "https://raw.githubusercontent.com/marioavittore-hash/sonora-apk/main/Sonora%203.6.apk",
-  "sha256": "f2a16d99c28c15bb2a796294aad9cead0deb16d1387293779c77fc92ed927e3b",
-  "notas": "Letra: o segundo toque no botão de letra esconde a letra, e os botões Salvar e Cancelar não ficam mais embaixo do botão flutuante."
+  "versionCode": 28,
+  "versionName": "3.7",
+  "url": "https://raw.githubusercontent.com/marioavittore-hash/sonora-apk/main/Sonora%203.7.apk",
+  "sha256": "6babec39d45648452dad2b0612b68296c1e0d3cd4cf9d2d90b9039375fb18694",
+  "notas": "Letra: quando não acha a letra certa, o Sonora abre o Letras.mus.br já com a música e o cantor, e lembra a página que você escolher. As opções com outro cantor saíram."
 }
