@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "3.7",
-  "url": "https://raw.githubusercontent.com/marioavittore-hash/sonora-apk/main/Sonora%203.7.apk",
-  "sha256": "6babec39d45648452dad2b0612b68296c1e0d3cd4cf9d2d90b9039375fb18694",
-  "notas": "Letra: quando não acha a letra certa, o Sonora abre o Letras.mus.br já com a música e o cantor, e lembra a página que você escolher. As opções com outro cantor saíram."
+  "versionCode": 29,
+  "versionName": "3.8",
+  "url": "https://raw.githubusercontent.com/marioavittore-hash/sonora-apk/main/Sonora%203.8.apk",
+  "sha256": "5eafc5bada8c3c8027af04ccf244b1fd21aad21a65a1730825696a9023498ed8",
+  "notas": "Widget novo: a letra da música que está tocando vai passando na tela inicial do celular, com os botões de anterior, tocar e próxima. Para colocar: Configurações > Widget > Colocar na tela inicial."
 }
