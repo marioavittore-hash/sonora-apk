@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "3.5",
-  "url": "https://raw.githubusercontent.com/marioavittore-hash/sonora-apk/main/Sonora%203.5.apk",
-  "sha256": "1776e5464a0494fd07ab77f7f4897ff57c6a4db78b8624d57ea920753a45e5cd",
-  "notas": "A busca de letras ficou mais completa: tenta de várias formas, mostra opções quando a música aparece com outro cantor e avisa quando o site de letras não responde."
+  "versionCode": 27,
+  "versionName": "3.6",
+  "url": "https://raw.githubusercontent.com/marioavittore-hash/sonora-apk/main/Sonora%203.6.apk",
+  "sha256": "f2a16d99c28c15bb2a796294aad9cead0deb16d1387293779c77fc92ed927e3b",
+  "notas": "Letra: o segundo toque no botão de letra esconde a letra, e os botões Salvar e Cancelar não ficam mais embaixo do botão flutuante."
 }
