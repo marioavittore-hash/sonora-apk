@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "3.8",
-  "url": "https://raw.githubusercontent.com/marioavittore-hash/sonora-apk/main/Sonora%203.8.apk",
-  "sha256": "5eafc5bada8c3c8027af04ccf244b1fd21aad21a65a1730825696a9023498ed8",
-  "notas": "Widget novo: a letra da música que está tocando vai passando na tela inicial do celular, com os botões de anterior, tocar e próxima. Para colocar: Configurações > Widget > Colocar na tela inicial."
+  "versionCode": 30,
+  "versionName": "3.9",
+  "url": "https://raw.githubusercontent.com/marioavittore-hash/sonora-apk/main/Sonora%203.9.apk",
+  "sha256": "837f234bbde21203292d46e00d8b31c4aa6ba34174b09aec20eb9a3c5299be74",
+  "notas": "Dois toques no lado direito do vídeo avançam 10 segundos; no esquerdo, voltam 10. Continue tocando para somar mais 10. Configurações mostra a versão certa e \"Desenvolvido por Mário Vittore\"."
 }
